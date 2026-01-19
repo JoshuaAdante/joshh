@@ -1,0 +1,36 @@
+.app {
+  min-height: 100vh;
+  background-color: var(--primary-dark);
+  overflow-x: hidden;
+}
+
+.main-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.footer {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.05), rgba(139, 92, 246, 0.05));
+  border-top: 1px solid rgba(59, 130, 246, 0.2);
+  padding: 40px 20px;
+  text-align: center;
+  color: var(--text-muted);
+  margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 60px 0;
+  }
+
+  .main-content {
+    padding: 0 15px;
+  }
+}
